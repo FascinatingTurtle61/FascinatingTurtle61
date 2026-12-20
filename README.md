@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi everyone, I'm FascinatingTurtle61
 
-<!--
-**FascinatingTurtle61/FascinatingTurtle61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist · TypeScript
 
-Here are some ideas to get you started:
+> Yo. Game developer, Swift enjoyer. Enjoys yoga and tea. Learning Japanese. Building with Python & Flask.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Elixir, PHP, Scala, Java & Kotlin, Go & Docker
+
+### These days
+
+- 🧪 Exploring debugging
+- 🔨 Building a notes app
+- 📚 Learning OCaml and Lua
+
+### A few things about me
+
+- 🔭 Currently building a side project that keeps growing
+- ⚡ Into reading
+- 🌱 Learning French and Swedish
+- 🎯 Interested in developer tooling and performance
+
+_That's all for now — have a great day._
